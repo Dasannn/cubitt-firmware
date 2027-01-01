@@ -17,6 +17,7 @@
 !/analysis/reports/
 /analysis/reports/*
 !/analysis/reports/phase1_signature_verdict.md
+!/analysis/reports/cross_device_noise_ultra3.md
 !/docs/
 /docs/*
 !/docs/APK_ANALYSIS.md
